@@ -6,7 +6,7 @@
 <br>
 <br>
   <summary>
-    💻 I'm a software developer  , I work in the field of embedded systems,,,,
+    💻 I'm a software developer  , I work in the field of Testing Engineer | QA & QC | Manual & Automation,,,,
   </summary>
   <br/>
 
